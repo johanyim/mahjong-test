@@ -38,19 +38,27 @@ import Sortable from 'sortablejs';
 </script>
 
 
-<ul bind:this={example}>
-    {#each things as thing}
-    <li class="hover:translate-x-4 hover:bg-yellow-50">==={thing}===</li>
-    {/each}
-</ul>
+
+<div class="bg-green-200 flex min-h-screen flex-col overflow-hidden ">
+
+
+    <pre>
+    game id = {data.gameid}
+    </pre>
+
+
+    <div class="flex-1"></div>
+
+    <ul bind:this={example} class="flex-0 flex-row flex">
+        {#each things as thing}
+        <li class="hover:-translate-y-1 hover:bg-yellow-50 border-2">{thing}</li>
+        {/each}
+    </ul>
+
+</div>
 
 
 
-
-
-<pre>
-game id = {data.gameid}
-</pre>
 
 
 
